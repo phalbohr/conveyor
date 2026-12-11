@@ -14,7 +14,7 @@ Harnesses run as your user and, by default, without permission prompts. Read [Se
 
 ## Requirements
 
-- macOS or Linux. Windows is not supported.
+- macOS or Linux. On Windows, install and run the conveyor inside WSL (`wsl --install`), with Node.js, git, and the harness CLIs installed in WSL too; native Windows is not supported.
 - Node.js 22.12 or later, and git.
 - GitHub (github.com; GitHub Enterprise is not supported yet): `gh`, signed in (`gh auth login`) with the `project` scope, because the board with columns is a GitHub project. `gh auth refresh -s project` adds the scope to an existing sign-in. With a classic personal access token, add the `project` scope to the token.
 - GitLab: `glab`, signed in (`glab auth login`).
